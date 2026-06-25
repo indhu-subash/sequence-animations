@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: coral;
+    color: white;
+    font-size: 2rem;
+    line-height: 100px;
+    margin: 20px auto;
+    transition: all 1s ease;
+}
+
+.move {
+    transform: translateX(250px);
+}
+
+.rotate {
+    transform: rotate(360deg);
+}
+
+.fade {
+    opacity: 0;
+}
